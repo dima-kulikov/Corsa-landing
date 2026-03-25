@@ -1,0 +1,70 @@
+// Base
+$transparent: transparent;
+$current: currentColor;
+$light: #fff;
+$dark: rgba(255, 255, 255, 0.5);
+$dark600: #1d1c20;
+$dark900: #0b0b0b;
+$primary: #3effa1; // Solid/Primary
+$primary100: #18675d;
+
+// $primary: #3effa1; // Solid/Primary
+// $primary100: #3effa1; // Example
+// $secondary: #18675d; // Solid/Secondary
+// $tertiary: #2d6ae2; // Accent/Blue
+// $quaternary: #9f07e7; // Accent/Purple
+// $success: #00a624; // Accent/Green
+// $danger: #c70937; // Accent/Red
+// $accent: #e45d11; // Accent/Orange
+
+$fontMedium: "Poppins-Medium", sans-serif; //500
+$fontBold: "Poppins-Bold", sans-serif; //700
+$fontBlack: "RobotoSlab-Black", sans-serif; //900
+
+$headerHeight: 64px;
+
+@mixin _320 {
+  @media (min-width: 320px) {
+    @content;
+  }
+}
+@mixin _360 {
+  @media (min-width: 360px) {
+    @content;
+  }
+}
+@mixin _375 {
+  @media (min-width: 375px) {
+    @content;
+  }
+}
+@mixin _540 {
+  @media (min-width: 540px) {
+    @content;
+  }
+}
+@mixin _768 {
+  @media (min-width: 768px) {
+    @content;
+  }
+}
+@mixin _1024 {
+  @media (min-width: 1024px) {
+    @content;
+  }
+}
+@mixin _1280 {
+  @media (min-width: 1280px) {
+    @content;
+  }
+}
+@mixin _1440 {
+  @media (min-width: 1440px) {
+    @content;
+  }
+}
+@mixin _1920 {
+  @media (min-width: 1920px) {
+    @content;
+  }
+}

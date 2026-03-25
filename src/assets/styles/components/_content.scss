@@ -1,0 +1,238 @@
+.content {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  flex: 1;
+  padding: 0;
+  user-select: none;
+  @include _540 {
+    padding-bottom: 40px;
+  }
+  @include _1024 {
+    width: 1024px;
+    justify-content: start;
+    margin: 0 auto;
+    padding: 0 40px 173px;
+  }
+  @include _1440 {
+    width: 1440px;
+    justify-content: start;
+    margin: 0 auto;
+    padding: 0 62px 175px;
+  }
+  @include _1920 {
+    width: 1920px;
+    justify-content: start;
+    margin: 0 auto;
+    padding: 0 200px 300px;
+  }
+
+  .characters {
+    position: absolute;
+    width: 710px;
+    height: 100%;
+    @include _540 {
+      width: 1130px;
+    }
+    @include _768 {
+      width: 1400px;
+    }
+    @include _1024 {
+      width: 100%;
+    }
+
+    &__first,
+    &__second,
+    &__third {
+      position: absolute;
+    }
+
+    &__first {
+      bottom: 67px;
+      left: 50%;
+      transform: translateX(-92%);
+      width: 267px;
+      height: 437px;
+      @include _540 {
+        bottom: -14px;
+        transform: translateX(-92%);
+        width: 427px;
+        height: 697px;
+      }
+      @include _768 {
+        bottom: -65px;
+        transform: translateX(-92%);
+        width: 525px;
+        height: 859px;
+      }
+      @include _1024 {
+        bottom: -56px;
+        transform: translateX(-37%);
+        width: 414px;
+        height: 678px;
+      }
+      @include _1440 {
+        bottom: -131px;
+        transform: translateX(-63%);
+        width: 524px;
+        height: 857px;
+      }
+      @include _1920 {
+        bottom: -140px;
+        transform: translateX(-72%);
+        width: 617px;
+        height: 1010px;
+      }
+    }
+
+    &__second {
+      bottom: 20px;
+      right: 50%;
+      transform: translateX(88%);
+      width: 298px;
+      height: 488px;
+      @include _540 {
+        bottom: -74px;
+        transform: translateX(90%);
+        width: 477px;
+        height: 779px;
+      }
+      @include _768 {
+        bottom: -135px;
+        transform: translateX(90%);
+        width: 586px;
+        height: 959px;
+      }
+      @include _1024 {
+        bottom: -118px;
+        transform: translateX(135%);
+        width: 462px;
+        height: 757px;
+      }
+      @include _1440 {
+        bottom: -195px;
+        transform: translateX(135%);
+        width: 584px;
+        height: 957px;
+      }
+      @include _1920 {
+        bottom: -210px;
+        transform: translateX(128%);
+        width: 688px;
+        height: 1127px;
+      }
+    }
+
+    &__third {
+      bottom: -130px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 432px;
+      height: 707px;
+      @include _540 {
+        bottom: -315px;
+        transform: translateX(-49%);
+        width: 690px;
+        height: 1128px;
+      }
+      @include _768 {
+        bottom: -435px;
+        transform: translateX(-49%);
+        width: 849px;
+        height: 1389px;
+      }
+      @include _1024 {
+        bottom: -167px;
+        transform: translateX(-10%);
+        width: 546px;
+        height: 893px;
+      }
+      @include _1440 {
+        bottom: -396px;
+        transform: translateX(-23%);
+        width: 770px;
+        height: 1261px;
+      }
+      @include _1920 {
+        bottom: -447px;
+        transform: translateX(-29%);
+        width: 906px;
+        height: 1485px;
+      }
+    }
+  }
+  .bonus-wrapper {
+    position: relative;
+    margin-top: auto;
+  }
+
+  .bonus {
+    position: relative;
+    z-index: 5;
+    background-image: url("../../assets/img/bonus/frame.webp");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 420px;
+    min-height: 314px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    @include _1440 {
+      width: 548px;
+      min-height: 409px;
+    }
+
+    &__treasure {
+      display: none;
+      position: absolute;
+      top: -100px;
+      left: 50%;
+      width: 360px;
+      transform: translateX(-50%);
+      @include _540 {
+        display: block;
+      }
+      @include _1440 {
+        top: -140px;
+        width: 470px;
+      }
+    }
+
+    &__content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      width: 268px;
+      margin-top: 40px;
+      @include _1440 {
+        margin-top: 0;
+      }
+    }
+
+    &__content-title {
+      h1 {
+        font: 700 14px/20px $fontBold;
+        color: #794f34;
+      }
+    }
+
+    &__content-desc {
+      font: 900 32px/40px $fontBlack;
+      text-align: center;
+      color: #422a1f;
+    }
+
+    &__content-get-bonus {
+      font: 900 24px/32px $fontBlack;
+      text-align: center;
+      color: #b82c2c;
+      margin-bottom: 24px;
+    }
+  }
+}

@@ -1,0 +1,68 @@
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  position: relative;
+  max-width: 100%;
+  height: 100%;
+  font-family: "Ubuntu", "Arial", "Helvetica Neue", "Helvetica", sans-serif;
+  scroll-behavior: smooth;
+  text-rendering: optimizeSpeed;
+  background-color: #121212;
+  color: $light;
+}
+
+img {
+  max-width: 100%;
+  user-select: none;
+}
+
+.app {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: #121212;
+  position: relative;
+
+  .main {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  .main::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url(./../img/background/bg-page.webp) center / cover no-repeat;
+    animation: waveScale 8s ease-in-out infinite alternate;
+  }
+
+  @keyframes waveScale {
+    0% {
+      transform: scale(1);
+    }
+    100% {
+      transform: scale(1.08);
+    }
+  }
+
+  @include _768 {
+    @keyframes waveScale {
+      0% {
+        transform: scale(1);
+      }
+      100% {
+        transform: scale(1.03);
+      }
+    }
+  }
+}

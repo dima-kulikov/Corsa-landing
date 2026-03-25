@@ -1,0 +1,45 @@
+button {
+  position: relative;
+  outline: none;
+  overflow: hidden;
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+  align-items: center;
+  font: 700 14px/16px $fontBold;
+  background-color: $light;
+  color: $primary100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+
+  padding: 6px 0;
+  border: none;
+  border-radius: 28px;
+  box-shadow: 2px 2px 12px 0px rgba(95, 255, 178, 0.5);
+  @include _540 {
+    font: 700 16px/20px $fontBold;
+    padding: 16px 0;
+    max-width: 262px;
+  }
+  @include transition;
+
+  @include hover {
+    outline: none;
+    cursor: pointer;
+    box-shadow: 6px 4px 24px 0px rgba(95, 255, 178, 0.8);
+  }
+
+  &:focus,
+  &:active {
+    outline: none;
+  }
+}
+
+.button[disabled] {
+  cursor: not-allowed;
+  pointer-events: none;
+  background-color: rgba($dark, 0.5);
+  box-shadow: 4px 4px 0 rgba($dark, 0.5);
+}
